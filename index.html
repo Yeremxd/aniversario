@@ -1,28 +1,50 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="img/flowers.png" type="image/x-icon">
-    <title>Tulipanes — Para ti</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aniversario</title>
+  <link rel="stylesheet" href="main.css" />
 </head>
-
 <body>
-    <div class="greetings" aria-hidden="false">
-        <span>T</span><span>U</span><span>L</span><span>I</span><span>P</span><span>A</span><span>N</span><span>E</span><span>S</span>
-    </div>
-    <div class="description">
-        <span>Dedico estos bonitos tulipanes para ti.</span>
-    </div>
-    <div class="button">
-        <button class="botones" aria-label="Abrir regalo">
-            <a href="flower.html" style="color: #ffffff;">ABRE TU REGALO</a>
-        </button>
-    </div>
+  <main class="page page-1">
+    <!-- Mensaje principal -->
+    <h1 class="greeting" aria-live="polite">espero que te guste este detalle</h1>
 
+    <!-- Botón para ir a la siguiente página (ajusta href si usas otra ruta) -->
+    <a class="next-btn" href="pagina2.html" role="button" aria-label="Ir a la siguiente página">Siguiente</a>
+  </main>
+
+  <!-- Script sencillo que envuelve cada carácter en un <span> y aplica delays -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const el = document.querySelector('.greeting');
+      if (!el) return;
+
+      // Texto definitivo: si quieres respetar lo que ya hay en el HTML, cambiar a: el.textContent.trim()
+      const text = 'espero que te guste este detalle';
+
+      // Ajustes de timing (segundos)
+      const delayStep = 0.06;
+
+      // Vaciar y reconstruir con spans
+      el.innerHTML = '';
+
+      for (let i = 0; i < text.length; i++) {
+        const ch = text[i];
+        const span = document.createElement('span');
+        span.textContent = ch;
+
+        // Evitar que los espacios "salten" con delay visible
+        if (ch.trim() === '') {
+          span.classList.add('greeting-space');
+        } else {
+          span.style.animationDelay = (i * delayStep) + 's';
+        }
+
+        el.appendChild(span);
+      }
+    });
+  </script>
 </body>
-
 </html>
