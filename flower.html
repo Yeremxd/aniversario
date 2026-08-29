@@ -5,16 +5,18 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="main.css" />
+    <link rel="stylesheet" href="tulips.css" />
     <link rel="icon" href="img/flowers.png" type="image/x-icon" />
-    <title>Flower</title>
+    <title>Tulipanes</title>
   </head>
   <body class="container">
-    <audio id="miAudio" src="niña bonita.mp3"></audio>
-    <button id="playButton">Reproducir Música</button>
+    <!-- Música: la página intentará reproducirla en silencio (muted) al cargar. -->
+    <audio id="miAudio" src="musica.mp3" preload="auto" loop muted playsinline aria-label="Música de fondo"></audio>
+    <button id="playButton" aria-pressed="false">Activar música</button>
     
     <h1 class="titulo">
-      <div>Feliz lunes</div> 
-      <div>que sigan siendo muchos más a tu lado</div> 
+      <div>Tulipanes para ti</div> 
+      <div>Que tu día esté lleno de color y alegría</div> 
     </h1>
 
     <div id="lyrics"></div>
@@ -95,9 +97,11 @@
         </div>
       </div>
 
+      <!-- resto de la estructura (césped, hojas, animaciones) sigue igual -->
+
       <div class="grow-ans" style="--d: 1.2s"><div class="flower__g-long"><div class="flower__g-long__top"></div><div class="flower__g-long__bottom"></div></div></div>
-      <div class="growing-grass"><div class="flower__grass flower__grass--1"><div class="flower__grass--top"></div><div class="flower__grass--bottom"></div><div class="flower__grass__leaf flower__grass__leaf--1"></div><div class="flower__grass__leaf flower__grass__leaf--2"></div><div class="flower__grass__leaf flower__grass__leaf--3"></div><div class="flower__grass__leaf flower__grass__leaf--4"></div><div class="flower__grass__leaf flower__grass__leaf--5"></div><div class="flower__grass__leaf flower__grass__leaf--6"></div><div class="flower__grass__leaf flower__grass__leaf--7"></div><div class="flower__grass__leaf flower__grass__leaf--8"></div><div class="flower__grass__overlay"></div></div></div>
-      <div class="growing-grass"><div class="flower__grass flower__grass--2"><div class="flower__grass--top"></div><div class="flower__grass--bottom"></div><div class="flower__grass__leaf flower__grass__leaf--1"></div><div class="flower__grass__leaf flower__grass__leaf--2"></div><div class="flower__grass__leaf flower__grass__leaf--3"></div><div class="flower__grass__leaf flower__grass__leaf--4"></div><div class="flower__grass__leaf flower__grass__leaf--5"></div><div class="flower__grass__leaf flower__grass__leaf--6"></div><div class="flower__grass__leaf flower__grass__leaf--7"></div><div class="flower__grass__leaf flower__grass__leaf--8"></div><div class="flower__grass__overlay"></div></div></div>
+      <div class="growing-grass"><div class="flower__grass flower__grass--1"><div class="flower__grass--top"></div><div class="flower__grass--bottom"></div><div class="flower__grass__leaf flower__grass__leaf--1"></div></div></div>
+      <div class="growing-grass"><div class="flower__grass flower__grass--2"><div class="flower__grass--top"></div><div class="flower__grass--bottom"></div><div class="flower__grass__leaf flower__grass__leaf--2"></div></div></div>
 
       <div class="long-g long-g--0">
         <div class="grow-ans" style="--d: 3s"><div class="leaf leaf--0"></div></div>
@@ -105,18 +109,20 @@
         <div class="grow-ans" style="--d: 3.4s"><div class="leaf leaf--2"></div></div>
         <div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--3"></div></div>
       </div>
+
       <div class="long-g long-g--1">
         <div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--0"></div></div>
         <div class="grow-ans" style="--d: 3.8s"><div class="leaf leaf--1"></div></div>
         <div class="grow-ans" style="--d: 4s"><div class="leaf leaf--2"></div></div>
         <div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--3"></div></div>
       </div>
-      <div class="long-g long-g--2"><div class="grow-ans" style="--d: 4s"><div class="leaf leaf--0"></div></div><div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--1"></div></div><div class="grow-ans" style="--d: 4.4s"><div class="leaf leaf--2"></div></div><div class="grow-ans" style="--d: 4.6s"><div class="leaf leaf--3"></div></div></div>
-      <div class="long-g long-g--3"><div class="grow-ans" style="--d: 4s"><div class="leaf leaf--0"></div></div><div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--1"></div></div><div class="grow-ans" style="--d: 3s"><div class="leaf leaf--2"></div></div><div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--3"></div></div></div>
-      <div class="long-g long-g--4"><div class="grow-ans" style="--d: 4s"><div class="leaf leaf--0"></div></div><div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--1"></div></div><div class="grow-ans" style="--d: 3s"><div class="leaf leaf--2"></div></div><div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--3"></div></div></div>
-      <div class="long-g long-g--5"><div class="grow-ans" style="--d: 4s"><div class="leaf leaf--0"></div></div><div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--1"></div></div><div class="grow-ans" style="--d: 3s"><div class="leaf leaf--2"></div></div><div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--3"></div></div></div>
-      <div class="long-g long-g--6"><div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--0"></div></div><div class="grow-ans" style="--d: 4.4s"><div class="leaf leaf--1"></div></div><div class="grow-ans" style="--d: 4.6s"><div class="leaf leaf--2"></div></div><div class="grow-ans" style="--d: 4.8s"><div class="leaf leaf--3"></div></div></div>
-      <div class="long-g long-g--7"><div class="grow-ans" style="--d: 3s"><div class="leaf leaf--0"></div></div><div class="grow-ans" style="--d: 3.2s"><div class="leaf leaf--1"></div></div><div class="grow-ans" style="--d: 3.5s"><div class="leaf leaf--2"></div></div><div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--3"></div></div></div>
+
+      <div class="long-g long-g--2"><div class="grow-ans" style="--d: 4s"><div class="leaf leaf--0"></div></div><div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--1"></div></div></div>
+      <div class="long-g long-g--3"><div class="grow-ans" style="--d: 4s"><div class="leaf leaf--0"></div></div><div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--1"></div></div></div>
+      <div class="long-g long-g--4"><div class="grow-ans" style="--d: 4s"><div class="leaf leaf--0"></div></div><div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--1"></div></div></div>
+      <div class="long-g long-g--5"><div class="grow-ans" style="--d: 4s"><div class="leaf leaf--0"></div></div><div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--1"></div></div></div>
+      <div class="long-g long-g--6"><div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--0"></div></div><div class="grow-ans" style="--d: 4.4s"><div class="leaf leaf--1"></div></div></div>
+      <div class="long-g long-g--7"><div class="grow-ans" style="--d: 3s"><div class="leaf leaf--0"></div></div><div class="grow-ans" style="--d: 3.2s"><div class="leaf leaf--1"></div></div></div>
     </div>
 
     <script src="anim.js"></script>

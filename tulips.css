@@ -1,0 +1,28 @@
+/* Archivo nuevo: tulips.css
+   Este archivo sobre-escribe colores para dar un aspecto de tulipanes
+*/
+:root{
+  --tulip-red: #ff4d4d;
+  --tulip-pink: #ffb6c1;
+  --tulip-yellow: #ffd700;
+}
+
+/* Cambiamos los pétalos a colores de tulipán */
+.flower__leaf {
+  background-color: var(--tulip-red) !important;
+}
+
+/* Pétalo destacado en amarillo */
+.flower__leaf--4 {
+  background-color: var(--tulip-yellow) !important;
+}
+
+/* Luces más cálidas */
+.flower__light {
+  background-color: rgba(255,215,0,0.95) !important;
+}
+
+/* Ajustes para móviles */
+@media only screen and (max-width: 600px){
+  .flower__leaf { transform: scale(0.95) !important; }
+}
